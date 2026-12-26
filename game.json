@@ -1,0 +1,13 @@
+{
+  "repo": "InjusticeiOS",
+  "revision": "6856ee1132ed7857b7471b0f47a513ad25551345",
+  "title": "Injustice: Gods Among Us Ultimate Edition",
+  "disc": "1",
+  "media": "6E8A6609",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "d27ddc5eb709af606b5e046f70a314bda68cdabdd0b46cccf0bff930fc946090"
+    }
+  ]
+}
